@@ -4,36 +4,48 @@
 <meta charset="UTF-8">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kfz-Werkstatt &amp; HU in Musterstadt | Musterwerkstatt</title>
-<meta name="description" content="HU &amp; AU direkt im Haus, Reparaturen aller Marken, Inspektion, Reifen- und Klimaservice in Musterstadt.">
+<title>Kfz-Werkstatt &amp; HU in Paderborn | AMB Kraftfahrzeugtechnik</title>
+<meta name="description" content="AMB Kraftfahrzeugtechnik Paderborn: TÜV/AU im Haus, Reparaturen aller Art, Inspektion und Ölservice, Reifen- und Klimaservice, An- und Verkauf von Fahrzeugen.">
 <meta name="theme-color" content="#111214">
-<meta property="og:title" content="Musterwerkstatt – Präzise Technik, HU im Haus">
-<meta property="og:description" content="HU &amp; AU im Haus, Reparaturen aller Marken. Musterstraße 1, Musterstadt.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:title" content="AMB Kraftfahrzeugtechnik – Ihre Kfz-Werkstatt in Paderborn">
+<meta property="og:description" content="TÜV/AU im Haus, Reparaturen aller Art. Pamplonastraße 48, 33106 Paderborn.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://www.amb-kfz.de/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:image" content="https://www.amb-kfz.de/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo AMB Kraftfahrzeugtechnik – TÜV im Haus, Pamplonastraße 48, Paderborn">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.amb-kfz.de/">
 
-<!-- VORSCHAU: Schriften kommen hier von Google Fonts.
-     FÜR DEN LIVE-BETRIEB (DSGVO): Archivo + Inter herunterladen, in /fonts/ ablegen,
-     diese <link>-Zeile löschen und den @font-face-Block unten aktivieren. -->
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Inter:wght@400;500;600&display=swap">
+<link rel="preload" href="fonts/archivo-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <!-- Strukturierte Firmendaten für Google – mit echten Daten füllen -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "AutoRepair",
-  "name": "Musterwerkstatt",
-  "url": "https://www.example.com/",
-  "telephone": "+49 1234 567890",
-  "email": "info@example.com",
-  "address": {"@type": "PostalAddress","streetAddress": "Musterstraße 1","postalCode": "12345","addressLocality": "Musterstadt","addressCountry": "DE"},
+  "name": "AMB Kraftfahrzeugtechnik",
+  "url": "https://www.amb-kfz.de/",
+  "logo": "https://www.amb-kfz.de/img/amb-logo-dunkel.svg",
+  "image": "https://www.amb-kfz.de/img/og-image.jpg",
+  "telephone": "+49 5251 31449",
+  "email": "info@amb-kfz.de",
+  "address": {"@type": "PostalAddress","streetAddress": "Pamplonastraße 48","postalCode": "33106","addressLocality": "Paderborn","addressCountry": "DE"},
+  "geo": {"@type": "GeoCoordinates","latitude": 51.71152,"longitude": 8.73292},
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens": "09:00","closes": "19:00"}]
 }
 </script>
 
 <style>
-/* @font-face{font-family:'Archivo';font-style:normal;font-weight:400 900;font-stretch:62% 125%;font-display:swap;src:url('/fonts/archivo-variable.woff2') format('woff2')}
-   @font-face{font-family:'Archivo';font-style:italic;font-weight:400 900;font-stretch:62% 125%;font-display:swap;src:url('/fonts/archivo-italic-variable.woff2') format('woff2')}
-   @font-face{font-family:'Inter';font-weight:400 600;font-display:swap;src:url('/fonts/inter-variable.woff2') format('woff2')} */
+@font-face{font-family:'Archivo';font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url('fonts/archivo-latin.woff2') format('woff2')}
+@font-face{font-family:'Archivo';font-style:italic;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url('fonts/archivo-italic-latin.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/inter-latin.woff2') format('woff2')}
+/* Schriften liegen lokal in /fonts (SIL Open Font License, Lizenzen dort) – keine Verbindung zu Google */
 
 :root{
   --ink:#111214;--ink2:#17181b;--card:#1c1d21;--line:#2a2b30;
@@ -44,7 +56,7 @@
   --body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{background:var(--ink);color:var(--text);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:2px solid var(--red2);outline-offset:3px}
@@ -82,15 +94,18 @@ h3.w{font-size:1.25rem;line-height:1.1}
 .light .btn-ghost{border-color:#bdb9b0}
 .light .btn-ghost:hover{border-color:var(--dark)}
 .btn-white{background:#fff;color:var(--dark)}
-.wa{color:#25d366}
 
 /* Kopfleiste */
 header{position:fixed;inset:0 0 auto;z-index:50;border-bottom:1px solid transparent;transition:background .3s,border-color .3s}
 header.scrolled{background:rgba(17,18,20,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
-.logo{display:flex;align-items:center;gap:12px}
-.logo .w{font-size:1.9rem}
-.logo small{font-size:.68rem;line-height:1.3;color:var(--muted);text-transform:uppercase;letter-spacing:.16em}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
+.logo{display:flex;align-items:center;gap:14px;transition:opacity .4s,transform .4s}
+.logo img{display:block;height:50px;width:auto}
+.logo small{padding-left:14px;border-left:1px solid #3a3b40;font:600 .68rem/1.45 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.logo small b{display:block;color:var(--text);font-weight:600}
+/* Auf der Startseite erscheint das Header-Logo erst, wenn das große Logo aus dem Bild ist */
+.js header:not(.show-logo) .logo{opacity:0;transform:translateY(-6px);pointer-events:none}
+@media(max-width:700px){.logo img{height:42px}.logo small{display:none}}
 .nav ul{display:flex;gap:30px;list-style:none}
 .nav ul a{font-size:.9rem;color:var(--muted);transition:color .2s}
 .nav ul a:hover{color:var(--text)}
@@ -108,7 +123,14 @@ header.scrolled{background:rgba(17,18,20,.88);backdrop-filter:blur(12px);-webkit
 @keyframes slide{from{opacity:0;transform:skewX(-24deg) translateX(40vw)}to{opacity:1;transform:skewX(-24deg)}}
 .hero-grid{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:center}
 .hero .eyebrow{animation:up .8s both}
-.hero h1{font-size:clamp(2.2rem,5.6vw,4.6rem);margin-bottom:26px;animation:up .9s .1s both}
+.hero h1{margin-bottom:30px;animation:up .9s .1s both}
+.hero-logo{display:block;width:clamp(250px,36vw,480px);height:auto;margin:6px 0 30px -1.5%;filter:drop-shadow(0 18px 40px rgba(0,0,0,.55))}
+.hero-claim{display:flex;align-items:center;gap:18px;font-size:clamp(1.9rem,4.2vw,3.4rem)}
+.hero-claim::before{content:"";width:46px;height:.62em;background:var(--red);transform:skewX(-24deg);flex:none}
+/* Ring aus dem Logo als Hintergrundmotiv */
+.ring{position:absolute;right:-8%;top:50%;width:min(66vw,860px);aspect-ratio:1;transform:translateY(-50%);pointer-events:none;opacity:.16;animation:ringIn 1.6s .2s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ringIn{from{opacity:0;transform:translateY(-50%) rotate(-25deg) scale(.94)}to{opacity:.16;transform:translateY(-50%)}}
+@media(max-width:900px){.ring{width:110vw;right:-62%;top:62%;animation:none;opacity:.08}}
 .hero .lead{color:#b8b8b3;margin-bottom:34px;animation:up .9s .2s both}
 .cta{display:flex;flex-wrap:wrap;gap:14px;animation:up .9s .3s both}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
@@ -258,6 +280,39 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
 .why-item p{color:var(--muted-l);font-size:.95rem}
 @media(max-width:900px){.why-grid{grid-template-columns:1fr;gap:40px}}
 
+/* Terminanfrage */
+.form-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.form-aside{position:sticky;top:110px}
+.form-aside .contact-lines{margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+@media(max-width:900px){.form-aside{position:static}}
+.form-aside .line{color:var(--muted)}
+.form-aside .line .i{color:var(--red)}
+.form-aside .line a:hover{color:var(--text)}
+.tform{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--red);padding:34px}
+.tform .fields{gap:16px}
+.tform input,.tform textarea{width:100%;padding:13px 14px;background:#0b0c0d;border:1px solid var(--line);color:var(--text);font:inherit;border-radius:0;-webkit-appearance:none;appearance:none}
+.tform textarea{min-height:120px;resize:vertical}
+.tform input:hover,.tform textarea:hover{border-color:#4a4b50}
+.tform input:focus,.tform textarea:focus,.tform select:focus{outline:none;border-color:var(--red2)}
+.tform input[type=date]{color-scheme:dark}
+.tform .label{color:var(--muted)}
+.tform .label em{font-style:normal;color:var(--red2)}
+.tform .hint{display:block;font-size:.8rem;color:var(--warn);margin-top:8px;min-height:0}
+.tform .hint:empty{display:none}
+.tform .check{display:flex;gap:12px;align-items:flex-start;font-size:.85rem;color:var(--muted);cursor:pointer}
+.tform .check input{width:18px;height:18px;flex:none;margin-top:2px;padding:0;-webkit-appearance:auto;appearance:auto;accent-color:var(--red)}
+.tform .check a{text-decoration:underline}
+.tform .actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:24px}
+.tform .actions small{color:var(--muted);font-size:.82rem;max-width:36ch}
+.tform [aria-invalid=true]{border-color:var(--red2)}
+.form-msg{margin-top:20px;padding:16px 18px;background:rgba(255,255,255,.04);border-left:4px solid var(--ok);font-size:.92rem;color:var(--muted)}
+.form-msg b{color:var(--text)}
+.form-msg.err{border-left-color:var(--red2)}
+.form-msg[hidden]{display:none}
+.form-msg a{text-decoration:underline;color:var(--text)}
+@media(max-width:900px){.form-grid{grid-template-columns:1fr;gap:36px}.tform{padding:24px}}
+@media(max-width:600px){.tform .fields{grid-template-columns:1fr}}
+
 /* Fußzeile */
 .site-footer{padding:46px 0 40px;color:var(--muted);font-size:.9rem}
 .site-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
@@ -290,7 +345,6 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
-  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.5A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c.3 1.8 1.7 3.6 4 4.6"/></symbol>
   <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
   <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
   <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4M4 4h14l-3 5 3 5H4"/></symbol>
@@ -302,36 +356,37 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
 
 <header id="top">
   <div class="wrap nav">
-    <!-- LOGO: durch <img src="logo.svg" alt="Firmenname" height="40"> ersetzen -->
-    <a href="#top" class="logo" aria-label="Musterwerkstatt – zur Startseite">
-      <span class="w">KFZ<span class="red">/</span></span>
-      <small>Musterwerkstatt<br>Musterstadt</small>
+    <a href="#top" class="logo" aria-label="AMB Kraftfahrzeugtechnik – zur Startseite">
+      <img src="img/amb-zeichen-hell.svg" alt="AMB" width="74" height="50">
+      <small><b>Kraftfahrzeugtechnik</b>Paderborn</small>
     </a>
     <nav aria-label="Hauptnavigation">
       <ul>
         <li><a href="#hu">HU &amp; AU</a></li>
         <li><a href="#leistungen">Leistungen</a></li>
+        <li><a href="#termin">Termin</a></li>
         <li><a href="#kontakt">Anfahrt</a></li>
         <li><a href="#bewertungen">Bewertungen</a></li>
         <li><a href="#warum">Über uns</a></li>
       </ul>
     </nav>
-    <a class="btn btn-red" href="tel:+491234567890"><span class="in"><svg class="i"><use href="#i-phone"/></svg>01234 567890</span></a>
+    <a class="btn btn-red" href="tel:+49525131449"><span class="in"><svg class="i"><use href="#i-phone"/></svg>05251 31449</span></a>
   </div>
 </header>
 
 <main>
 <!-- START -->
 <section class="hero">
+  <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a9a9a"/><stop offset=".45" stop-color="#f2f2f2"/><stop offset="1" stop-color="#8a8a8a"/></linearGradient></defs><circle cx="100" cy="100" r="92" fill="none" stroke="url(#silver)" stroke-width="9" pathLength="360" stroke-dasharray="270 90" transform="rotate(110 100 100)"/></svg>
   <div class="stripes" aria-hidden="true"><div class="s s1"></div><div class="s s2"></div><div class="s s3"></div></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Kfz-Werkstatt · Musterstadt</span>
-      <h1 class="w">Präzise<br>Technik.<br><span class="red">HU im Haus.</span></h1>
-      <p class="lead">Hauptuntersuchung und AU direkt bei uns – dazu Reparatur, Inspektion, Reifen und Klima für alle Marken. Ehrlich beraten, sauber gearbeitet.</p>
+      <span class="eyebrow">Ihre Kfz-Werkstatt in Paderborn</span>
+      <h1><img class="hero-logo" src="img/amb-logo-hell.svg" alt="AMB Kraftfahrzeugtechnik" width="480" height="371"><span class="hero-claim w red">TÜV im Haus.</span></h1>
+      <p class="lead">Willkommen in Ihrer Kfz-Reparaturwerkstatt! Wir helfen Ihnen bei allen Fragen rund um Ihr Auto: TÜV und AU direkt bei uns im Haus – dazu Reparaturen aller Art, Inspektion und Ölservice, Reifen- und Klimaservice sowie An- und Verkauf von Fahrzeugen aller Art.</p>
       <div class="cta">
-        <a class="btn btn-red" href="tel:+491234567890"><span class="in"><svg class="i"><use href="#i-phone"/></svg>Termin vereinbaren</span></a>
-        <a class="btn btn-ghost js-wa" href="#kontakt"><span class="in"><svg class="i wa"><use href="#i-wa"/></svg>WhatsApp schreiben</span></a>
+        <a class="btn btn-red" href="tel:+49525131449"><span class="in"><svg class="i"><use href="#i-phone"/></svg>Termin vereinbaren</span></a>
+        <a class="btn btn-ghost" href="#termin"><span class="in"><svg class="i"><use href="#i-mail"/></svg>Termin per E-Mail</span></a>
       </div>
     </div>
 
@@ -339,8 +394,8 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
       <div class="tower-head w">Auf einen Blick <small><span class="dot"></span>LIVE</small></div>
       <div class="row"><span>Nächster HU-Tag</span><b class="w red" data-hu-next>Mo · Mi · Fr</b></div>
       <div class="row"><span>Werkstatt</span><b><span class="dot" id="towerDot"></span><span data-status>Mo–Fr 09–19 Uhr</span></b></div>
-      <div class="row"><span>Adresse</span><b class="addr">Musterstraße 1<br><small>12345 Musterstadt</small></b></div>
-      <div class="row"><span>Google</span><b class="w">4,9 <span style="color:#fbbc04">★</span> <small>120 Bewertungen</small></b></div>
+      <div class="row"><span>Adresse</span><b class="addr">Pamplonastraße 48<br><small>33106 Paderborn</small></b></div>
+      <div class="row"><span>Telefon</span><b class="w"><a href="tel:+49525131449">05251 31449</a></b></div>
       <a class="tower-cta js-route" href="#kontakt" target="_blank" rel="noopener"><span class="w" style="font-size:1.05rem">Route planen</span><svg class="i"><use href="#i-arrow"/></svg></a>
     </aside>
   </div>
@@ -349,8 +404,8 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
 <!-- LAUFBAND -->
 <div class="marquee" aria-label="Unsere Leistungen">
   <div class="track w">
-    <span>HU &amp; AU im Haus</span><span class="sep">/</span><span>Reparatur</span><span class="sep">/</span><span>Inspektion</span><span class="sep">/</span><span>Reifen</span><span class="sep">/</span><span>Klima</span><span class="sep">/</span><span>An- &amp; Verkauf</span><span class="sep">/</span><span>Alle Marken</span><span class="sep">/</span>
-    <span aria-hidden="true">HU &amp; AU im Haus</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Reparatur</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Inspektion</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Reifen</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Klima</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">An- &amp; Verkauf</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Alle Marken</span><span class="sep" aria-hidden="true">/</span>
+    <span>TÜV &amp; AU im Haus</span><span class="sep">/</span><span>Reparatur</span><span class="sep">/</span><span>Inspektion</span><span class="sep">/</span><span>Reifen</span><span class="sep">/</span><span>Klima</span><span class="sep">/</span><span>An- &amp; Verkauf</span><span class="sep">/</span><span>Fahrzeuge aller Art</span><span class="sep">/</span>
+    <span aria-hidden="true">TÜV &amp; AU im Haus</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Reparatur</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Inspektion</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Reifen</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Klima</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">An- &amp; Verkauf</span><span class="sep" aria-hidden="true">/</span><span aria-hidden="true">Fahrzeuge aller Art</span><span class="sep" aria-hidden="true">/</span>
   </div>
 </div>
 <div class="checker" aria-hidden="true"></div>
@@ -361,12 +416,12 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
     <div class="rv">
       <span class="eyebrow">Hauptuntersuchung &amp; AU</span>
       <h2 class="w">Ihre HU in<br><span class="red">drei Schritten.</span></h2>
-      <p class="lead">An unseren HU-Tagen prüft ein Sachverständiger der <span class="ph">[Prüforganisation]</span> direkt bei uns in der Werkstatt. Werden Mängel festgestellt, beheben wir sie sofort – die Nachprüfung erfolgt im selben Haus.</p>
+      <p class="lead">Hauptuntersuchungen finden bei uns montags, mittwochs und freitags statt. An diesen Tagen prüfen Sachverständige von TÜV Rheinland und DEKRA direkt bei uns in der Werkstatt. Werden Mängel festgestellt, beheben wir sie sofort – die Nachprüfung erfolgt im selben Haus.</p>
     </div>
     <div class="hu-grid">
       <div>
         <ol class="steps">
-          <li class="step rv"><span class="num w outline">01</span><div><h3 class="w">Termin sichern</h3><p>Kurz anrufen oder per WhatsApp melden – wir nennen Ihnen den passenden HU-Tag.</p></div></li>
+          <li class="step rv"><span class="num w outline">01</span><div><h3 class="w">Termin sichern</h3><p>Kurz anrufen oder das <a href="#termin" data-anliegen="TÜV / AU (Hauptuntersuchung)" style="text-decoration:underline">Terminformular</a> nutzen – wir nennen Ihnen den passenden HU-Tag.</p></div></li>
           <li class="step rv"><span class="num w outline">02</span><div><h3 class="w">Prüfung vor Ort</h3><p>Die Hauptuntersuchung findet direkt in unserer Werkstatt statt. Keine Extrafahrt zur Prüfstelle.</p></div></li>
           <li class="step rv"><span class="num w outline">03</span><div><h3 class="w">Weiterfahren</h3><p>Bestanden? Neue Plakette und los. Mängel? Wir reparieren direkt und kümmern uns um die Nachprüfung.</p></div></li>
         </ol>
@@ -407,12 +462,66 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
       <p class="lead">Ob Prüfung, Wartung oder Reparatur – wir kümmern uns um Ihr Fahrzeug, egal welche Marke.</p>
     </div>
     <div class="svc-grid">
-      <article class="svc feat rv"><span class="tag">Im Haus</span><span class="num w outline">01</span><h3 class="w">HU &amp; AU</h3><p>Hauptuntersuchung und Abgasuntersuchung direkt bei uns – an drei Tagen pro Woche.</p></article>
-      <article class="svc rv"><span class="num w outline">02</span><h3 class="w">Reparaturen</h3><p>Von Bremsen über Fahrwerk bis Motor: Wir reparieren alle Marken und Modelle.</p></article>
-      <article class="svc rv"><span class="num w outline">03</span><h3 class="w">Inspektion &amp; Öl</h3><p>Regelmäßige Wartung und Ölwechsel – damit Ihr Auto zuverlässig bleibt.</p></article>
+      <article class="svc feat rv"><span class="tag">Im Haus</span><span class="num w outline">01</span><h3 class="w">HU &amp; AU</h3><p>TÜV und Abgasuntersuchung direkt bei uns im Haus – montags, mittwochs und freitags.</p></article>
+      <article class="svc rv"><span class="num w outline">02</span><h3 class="w">Reparaturen</h3><p>Reparaturen aller Art – von Bremsen über Fahrwerk bis Motor.</p></article>
+      <article class="svc rv"><span class="num w outline">03</span><h3 class="w">Inspektion &amp; Ölservice</h3><p>Regelmäßige Inspektion und Ölservice – damit Ihr Auto zuverlässig bleibt.</p></article>
       <article class="svc rv"><span class="num w outline">04</span><h3 class="w">Reifenservice</h3><p>Reifenwechsel, Montage und Auswuchten – für Sommer und Winter.</p></article>
       <article class="svc rv"><span class="num w outline">05</span><h3 class="w">Klimaservice</h3><p>Prüfung, Wartung und Befüllung Ihrer Klimaanlage.</p></article>
       <article class="svc rv"><span class="num w outline">06</span><h3 class="w">An- &amp; Verkauf</h3><p>Wir kaufen und verkaufen Fahrzeuge aller Art – fair und unkompliziert.</p></article>
+    </div>
+  </div>
+</section>
+
+<div class="checker" aria-hidden="true"></div>
+
+<!-- TERMIN ANFRAGEN -->
+<section id="termin" class="dark">
+  <div class="wrap">
+    <div class="form-grid">
+      <div class="form-aside rv">
+        <span class="eyebrow">Termin anfragen</span>
+        <h2 class="w">Termin per<br><span class="red">E-Mail anfragen.</span></h2>
+        <p class="lead">Füllen Sie das Formular aus – daraus entsteht eine fertige E-Mail an uns. Wir melden uns mit einer Terminbestätigung oder einem Alternativvorschlag.</p>
+        <div class="contact-lines">
+        <div class="line"><svg class="i"><use href="#i-mail"/></svg><a href="mailto:info@amb-kfz.de">info@amb-kfz.de</a></div>
+        <div class="line"><svg class="i"><use href="#i-phone"/></svg><a href="tel:+49525131449">05251 31449</a></div>
+        </div>
+      </div>
+
+      <form class="tform rv" id="terminForm" novalidate>
+        <div class="fields">
+          <div class="full"><label class="label" for="fAnliegen">Anliegen <em>*</em></label>
+            <select id="fAnliegen" name="anliegen" required>
+              <option value="">Bitte wählen …</option>
+              <option>TÜV / AU (Hauptuntersuchung)</option>
+              <option>Reparatur</option>
+              <option>Inspektion / Ölservice</option>
+              <option>Reifenservice</option>
+              <option>Klimaservice</option>
+              <option>An- / Verkauf eines Fahrzeugs</option>
+              <option>Sonstiges</option>
+            </select>
+          </div>
+          <div><label class="label" for="fName">Name <em>*</em></label><input id="fName" name="name" autocomplete="name" required></div>
+          <div><label class="label" for="fTel">Telefon <em>*</em></label><input id="fTel" name="telefon" type="tel" autocomplete="tel" required></div>
+          <div class="full"><label class="label" for="fMail">E-Mail</label><input id="fMail" name="email" type="email" autocomplete="email"></div>
+          <div><label class="label" for="fFzg">Fahrzeug</label><input id="fFzg" name="fahrzeug" placeholder="z. B. VW Golf, Bj. 2016"></div>
+          <div><label class="label" for="fKz">Kennzeichen</label><input id="fKz" name="kennzeichen" placeholder="z. B. PB-AB 123"></div>
+          <div><label class="label" for="fDatum">Wunschtermin <em>*</em></label><input id="fDatum" name="datum" type="date" required><span class="hint" id="fDatumHint"></span></div>
+          <div><label class="label" for="fZeit">Tageszeit</label>
+            <select id="fZeit" name="zeit">
+              <option>egal</option><option>vormittags</option><option>nachmittags</option>
+            </select>
+          </div>
+          <div class="full"><label class="label" for="fMsg">Nachricht</label><textarea id="fMsg" name="nachricht" placeholder="Was ist zu tun? Gibt es Auffälligkeiten?"></textarea></div>
+          <label class="check full"><input type="checkbox" id="fDs" required><span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verwendet werden. Mehr in der <a href="#">Datenschutzerklärung</a>. <em style="color:var(--red2);font-style:normal">*</em></span></label>
+        </div>
+        <div class="actions">
+          <button class="btn btn-red" type="submit"><span class="in"><svg class="i"><use href="#i-mail"/></svg>Terminanfrage senden</span></button>
+          <small>* Pflichtfeld. Die Anfrage ist unverbindlich, bis wir den Termin bestätigen.</small>
+        </div>
+        <div class="form-msg" id="formMsg" role="status" aria-live="polite" hidden></div>
+      </form>
     </div>
   </div>
 </section>
@@ -430,10 +539,10 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
       <div class="info">
         <div class="box rv">
           <span class="label">Direkt anrufen</span>
-          <a class="big-phone w" href="tel:+491234567890">01234 567890</a>
-          <div class="line"><svg class="i"><use href="#i-pin"/></svg><span>Musterstraße 1, 12345 Musterstadt</span></div>
-          <div class="line"><svg class="i"><use href="#i-mail"/></svg><a href="mailto:info@example.com">info@example.com</a></div>
-          <div class="line"><svg class="i wa"><use href="#i-wa"/></svg><a class="js-wa" href="#kontakt">WhatsApp: <span class="ph">[Nummer]</span></a></div>
+          <a class="big-phone w" href="tel:+49525131449">05251 31449</a>
+          <div class="line"><svg class="i"><use href="#i-pin"/></svg><span>Pamplonastraße 48, 33106 Paderborn</span></div>
+          <div class="line"><svg class="i"><use href="#i-mail"/></svg><a href="mailto:info@amb-kfz.de">info@amb-kfz.de</a></div>
+          <div class="line"><svg class="i"><use href="#i-arrow"/></svg><a href="#termin">Termin online anfragen</a></div>
         </div>
         <div class="box rv">
           <div class="status"><span class="dot" id="statusDot"></span><span data-status>Öffnungszeiten</span></div>
@@ -444,8 +553,8 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
         <div class="stripes" aria-hidden="true"><div class="s s1"></div><div class="s s2"></div><div class="s s3"></div></div>
         <div class="map-inner">
           <div>
-            <h3 class="w">Musterwerkstatt</h3>
-            <p style="margin-top:4px">Musterstraße 1 · 12345 Musterstadt</p>
+            <h3 class="w">AMB Kraftfahrzeugtechnik</h3>
+            <p style="margin-top:4px">Pamplonastraße 48 · 33106 Paderborn</p>
             <div class="map-actions">
               <button class="btn btn-red" id="loadMap" type="button"><span class="in">Karte laden</span></button>
               <a class="btn btn-ghost js-route" href="#kontakt" target="_blank" rel="noopener"><span class="in">Route planen<svg class="i"><use href="#i-arrow"/></svg></span></a>
@@ -467,10 +576,10 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
         <h2 class="w">Das sagen<br>unsere <span class="red">Kunden.</span></h2>
       </div>
       <div class="score">
-        <b class="w">4,9</b>
+        <b class="w"><span class="ph">[x,x]</span></b>
         <div>
           <span class="stars"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span>
-          <small>120 Rezensionen bei Google</small>
+          <small><span class="ph">[Anzahl]</span> Rezensionen bei Google</small>
         </div>
       </div>
     </div>
@@ -487,9 +596,9 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
     <div class="band rv" id="handel" style="margin-top:100px">
       <div>
         <h2 class="w">Auto verkaufen?<br>Neues suchen?</h2>
-        <p>Wir kaufen und verkaufen Fahrzeuge aller Art. Schicken Sie uns ein paar Fotos und die Eckdaten per WhatsApp – wir melden uns bei Ihnen.</p>
+        <p>Wir kaufen und verkaufen Fahrzeuge aller Art. Schicken Sie uns die Eckdaten Ihres Fahrzeugs über das Anfrageformular oder per E-Mail – wir melden uns bei Ihnen.</p>
       </div>
-      <a class="btn btn-white js-wa" data-wa-text="Hallo, ich interessiere mich für den An-/Verkauf eines Fahrzeugs:" href="#kontakt"><span class="in"><svg class="i wa"><use href="#i-wa"/></svg>Fahrzeug anbieten</span></a>
+      <a class="btn btn-white" href="#termin" data-anliegen="An- / Verkauf eines Fahrzeugs"><span class="in"><svg class="i"><use href="#i-mail"/></svg>Fahrzeug anbieten</span></a>
     </div>
   </div>
 </section>
@@ -500,17 +609,17 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
     <div class="rv">
       <span class="eyebrow">Warum wir</span>
       <h2 class="w">Persönlich.<br>Ehrlich.<br><span class="red">Präzise.</span></h2>
-      <p class="lead">Bei uns sind Sie keine Auftragsnummer. Wir nehmen uns Zeit, erklären verständlich und machen nur, was Ihr Auto wirklich braucht. <span class="ph">[Meisterbetrieb seit ____]</span></p>
+      <p class="lead">Wir helfen Ihnen bei allen Fragen rund um Ihr Auto. Sie haben Fragen? Kommen Sie einfach vorbei und lassen Sie sich individuell beraten!</p>
       <blockquote class="quote">
         <p><span class="ph">[Persönliches Statement des Inhabers – 2–3 Sätze]</span></p>
-        <footer>Max Mustermann · Inhaber</footer>
+        <footer>Mustafa Akbulut · Geschäftsleitung</footer>
       </blockquote>
     </div>
     <ul class="why-list">
       <li class="why-item rv"><svg class="i"><use href="#i-chat"/></svg><div><h3 class="w">Erst beraten, dann reparieren</h3><p>Wir erklären, was nötig ist, bevor wir loslegen. Keine bösen Überraschungen.</p></div></li>
       <li class="why-item rv"><svg class="i"><use href="#i-user"/></svg><div><h3 class="w">Persönlich statt anonym</h3><p>Ein fester Ansprechpartner, der Sie und Ihr Fahrzeug kennt.</p></div></li>
       <li class="why-item rv"><svg class="i"><use href="#i-flag"/></svg><div><h3 class="w">Alles an einem Ort</h3><p>HU, Reparatur und Nachprüfung in einer Werkstatt – ohne Fahrerei.</p></div></li>
-      <li class="why-item rv"><svg class="i i-fill"><use href="#i-star"/></svg><div><h3 class="w">Von Kunden bestätigt</h3><p>4,9 von 5 Sternen bei 120 Google-Rezensionen.</p></div></li>
+      <li class="why-item rv"><svg class="i i-fill"><use href="#i-star"/></svg><div><h3 class="w">Von Kunden bestätigt</h3><p><span class="ph">[x,x]</span> von 5 Sternen bei <span class="ph">[Anzahl]</span> Google-Rezensionen.</p></div></li>
     </ul>
   </div>
 </section>
@@ -520,30 +629,29 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
 <footer class="site-footer dark">
   <div class="wrap">
     <div style="display:flex;align-items:center;gap:18px;flex-wrap:wrap">
-      <span class="w" style="font-size:1.4rem;color:var(--text)">KFZ<span class="red">/</span></span>
-      <span>© <span id="year">2026</span> Musterwerkstatt · Musterstraße 1 · 12345 Musterstadt</span>
+      <img src="img/amb-logo-hell.svg" alt="AMB Kraftfahrzeugtechnik" width="91" height="70" style="display:block">
+      <span>© <span id="year">2026</span> AMB Kraftfahrzeugtechnik · Pamplonastraße 48 · 33106 Paderborn</span>
     </div>
-    <nav aria-label="Rechtliches"><a href="#">Impressum</a><a href="#">Datenschutz</a></nav>
+    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="#">Datenschutz</a></nav>
   </div>
 </footer>
 
 <div class="mbar">
-  <a href="tel:+491234567890"><svg class="i"><use href="#i-phone"/></svg>Anrufen</a>
-  <a class="js-wa" href="#kontakt"><svg class="i wa"><use href="#i-wa"/></svg>WhatsApp</a>
+  <a href="tel:+49525131449"><svg class="i"><use href="#i-phone"/></svg>Anrufen</a>
+  <a href="#termin"><svg class="i"><use href="#i-mail"/></svg>Termin</a>
 </div>
 
 <script>
 /* ===== EINSTELLUNGEN ===== */
 const CONFIG = {
-  whatsapp: '49XXXXXXXXXXX',          // Handynummer ohne +, ohne führende 0
-  waText: 'Hallo, ich habe eine Frage:',
-  mapQuery: 'Musterstraße 1, 12345 Musterstadt', // Adresse für Karte & Route
+  email: 'info@amb-kfz.de', // Empfänger der Terminanfragen
+  mapQuery: 'AMB Kraftfahrzeugtechnik, Pamplonastraße 48, 33106 Paderborn', // Adresse für Karte & Route
   hours: {                            // 0 = Sonntag … 6 = Samstag, null = geschlossen
     1: ['09:00','19:00'], 2: ['09:00','19:00'], 3: ['09:00','19:00'],
     4: ['09:00','19:00'], 5: ['09:00','19:00'], 6: null, 0: null
   },
   huDays: [1, 3, 5],                  // Montag, Mittwoch, Freitag
-  closedDates: ['2026-12-25','2026-12-26','2027-01-01'] // Feiertage / Betriebsurlaub
+  closedDates: []                     // Betriebsurlaub u. Ä., z. B. ['2027-07-19','2027-07-20']. Gesetzliche NRW-Feiertage werden automatisch berechnet.
 };
 
 const DAYS = ['Sonntag','Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag'];
@@ -561,17 +669,23 @@ const key = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())
 const fmt = d => `${pad(d.getDate())}.${pad(d.getMonth() + 1)}.`;
 const toMin = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
 const addDays = (d, i) => { const x = new Date(d); x.setDate(x.getDate() + i); return x; };
-const isOpenDay = d => !!CONFIG.hours[d.getDay()] && !CONFIG.closedDates.includes(key(d));
-
-/* WhatsApp- und Routen-Links */
-function bindWa(root = document) {
-  root.querySelectorAll('.js-wa').forEach(a => {
-    const t = a.dataset.waText || CONFIG.waText;
-    a.href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
-    a.target = '_blank'; a.rel = 'noopener';
-  });
+/* Gesetzliche Feiertage NRW – bewegliche Tage über Ostersonntag (Gauß/Anonymus-Formel) */
+const holidayCache = {};
+function holidaysNRW(y) {
+  if (holidayCache[y]) return holidayCache[y];
+  const a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4,
+        f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30,
+        i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451),
+        month = Math.floor((h + l - 7 * m + 114) / 31), day = ((h + l - 7 * m + 114) % 31) + 1;
+  const easter = new Date(y, month - 1, day);
+  const set = new Set(['01-01', '05-01', '10-03', '11-01', '12-25', '12-26'].map(md => `${y}-${md}`));
+  [-2, 1, 39, 50, 60].forEach(o => set.add(key(addDays(easter, o)))); // Karfreitag, Ostermontag, Himmelfahrt, Pfingstmontag, Fronleichnam
+  return holidayCache[y] = set;
 }
-bindWa();
+const isHoliday = d => holidaysNRW(d.getFullYear()).has(key(d));
+const isOpenDay = d => !!CONFIG.hours[d.getDay()] && !isHoliday(d) && !CONFIG.closedDates.includes(key(d));
+
+/* Routen-Links */
 document.querySelectorAll('.js-route').forEach(a => a.href = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(CONFIG.mapQuery));
 
 /* Nächster HU-Tag */
@@ -641,11 +755,69 @@ function calc() {
   out.innerHTML =
     `<small>Nächste HU fällig</small><div class="big w">${MONTHS[due.getMonth()]} ${due.getFullYear()}</div><p>${msg}</p>
      <div class="meta"><span class="swatch" style="background:${P_COL[pi]}"></span>Plakettenfarbe: ${P_NAME[pi]}</div>` +
-    (cls !== 'ok' ? `<a class="btn btn-red js-wa" data-wa-text="Hallo, ich möchte einen HU-Termin vereinbaren." href="#kontakt"><span class="in"><svg class="i"><use href="#i-wa"/></svg>HU-Termin anfragen</span></a>` : '');
-  bindWa(out);
+    (cls !== 'ok' ? `<a class="btn btn-red" href="#termin" data-anliegen="TÜV / AU (Hauptuntersuchung)"><span class="in"><svg class="i"><use href="#i-mail"/></svg>HU-Termin anfragen</span></a>` : '');
 }
 [cm, cy, ct].forEach(s => s.addEventListener('change', calc));
 calc();
+
+/* Terminanfrage per E-Mail */
+const tf = document.getElementById('terminForm');
+const fA = document.getElementById('fAnliegen'), fD = document.getElementById('fDatum'), fHint = document.getElementById('fDatumHint'), fMsg = document.getElementById('formMsg');
+fD.min = key(addDays(now, 1));
+fD.max = key(addDays(now, 120));
+const isHu = () => fA.value.startsWith('TÜV');
+function checkDate() {
+  fHint.textContent = '';
+  if (!fD.value) return true;
+  const d = new Date(fD.value + 'T12:00');
+  if (!isOpenDay(d)) { fHint.textContent = `Am ${DAYS[d.getDay()]}, ${fmt(d)} haben wir geschlossen. Bitte anderen Tag wählen.`; return false; }
+  if (isHu() && !CONFIG.huDays.includes(d.getDay())) fHint.textContent = 'Hinweis: Die HU findet nur ' + CONFIG.huDays.map(i => DAYS[i]).join(', ').replace(/, ([^,]*)$/, ' und $1') + ' statt.';
+  return true;
+}
+[fA, fD].forEach(el => el.addEventListener('change', checkDate));
+
+/* Buttons wie „HU-Termin anfragen“ füllen das Anliegen vor */
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-anliegen]');
+  if (!a) return;
+  fA.value = a.dataset.anliegen; checkDate();
+});
+
+tf.addEventListener('submit', e => {
+  e.preventDefault();
+  let first = null;
+  tf.querySelectorAll('[required]').forEach(el => {
+    const bad = el.type === 'checkbox' ? !el.checked : !el.value.trim() || !el.checkValidity();
+    el.setAttribute('aria-invalid', bad);
+    if (bad && !first) first = el;
+  });
+  const mail = document.getElementById('fMail');
+  if (mail.value && !mail.checkValidity()) { mail.setAttribute('aria-invalid', true); first = first || mail; } else mail.removeAttribute('aria-invalid');
+  if (!checkDate()) { fD.setAttribute('aria-invalid', true); first = first || fD; }
+  if (first) {
+    fMsg.hidden = false; fMsg.className = 'form-msg err';
+    fMsg.textContent = 'Bitte die markierten Felder prüfen.';
+    first.focus(); return;
+  }
+  const v = id => document.getElementById(id).value.trim();
+  const d = new Date(fD.value + 'T12:00');
+  const datum = `${DAYS[d.getDay()]}, ${fmt(d)}${d.getFullYear()}`;
+  const subject = `Terminanfrage: ${v('fAnliegen')} – ${datum}`;
+  const body = [
+    'Guten Tag,', '', 'ich möchte gern einen Termin vereinbaren.', '',
+    `Anliegen: ${v('fAnliegen')}`,
+    `Wunschtermin: ${datum} (${v('fZeit')})`,
+    `Fahrzeug: ${v('fFzg') || '–'}`,
+    `Kennzeichen: ${v('fKz') || '–'}`, '',
+    'Nachricht:', v('fMsg') || '–', '',
+    'Kontakt:', v('fName'), `Telefon: ${v('fTel')}`, v('fMail') ? `E-Mail: ${v('fMail')}` : '', '',
+    'Vielen Dank!'
+  ].join('\n');
+  const href = `mailto:${CONFIG.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  location.href = href;
+  fMsg.hidden = false; fMsg.className = 'form-msg';
+  fMsg.innerHTML = `<b>Ihr E-Mail-Programm sollte sich jetzt öffnen.</b> Bitte senden Sie die vorbereitete Nachricht dort ab. Öffnet sich nichts? Dann schreiben Sie direkt an <a href="mailto:${CONFIG.email}">${CONFIG.email}</a> oder rufen Sie uns an.`;
+});
 
 /* Einblenden beim Scrollen */
 if ('IntersectionObserver' in window) {
@@ -671,6 +843,12 @@ if ('IntersectionObserver' in window && heroCta) {
 const header = document.querySelector('header');
 const onScroll = () => header.classList.toggle('scrolled', scrollY > 20);
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+/* Header-Logo erst zeigen, wenn das große Logo aus dem Bild ist */
+const heroLogo = document.querySelector('.hero-logo');
+if ('IntersectionObserver' in window && heroLogo) {
+  new IntersectionObserver(([e]) => header.classList.toggle('show-logo', !e.isIntersecting)).observe(heroLogo);
+} else header.classList.add('show-logo');
 
 /* Karte erst nach Klick (Datenschutz) */
 document.getElementById('loadMap').addEventListener('click', () => {

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum | AMB Kraftfahrzeugtechnik</title>
+<meta name="theme-color" content="#111214">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Archivo';font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url('fonts/archivo-latin.woff2') format('woff2')}
+@font-face{font-family:'Archivo';font-style:italic;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url('fonts/archivo-italic-latin.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/inter-latin.woff2') format('woff2')}
+/* Schriften liegen lokal in /fonts (SIL Open Font License, Lizenzen dort) – keine Verbindung zu Google */
+:root{--ink:#111214;--line:#2a2b30;--paper:#f3f2ef;--paper2:#fff;--pline:#dcd9d2;--text:#f3f3f0;--muted:#a3a39e;--dark:#141414;--muted-l:#5f5f5a;--red:#d7141a;--red2:#ef2b30;
+  --wide:'Archivo','Arial Black',sans-serif;--body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--dark);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{width:min(860px,100% - 40px);margin-inline:auto}
+.w{font-family:var(--wide);font-stretch:125%;font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;line-height:.98}
+.red{color:var(--red)}
+header{background:var(--ink);color:var(--text);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px;gap:20px}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo img{display:block;height:50px;width:auto}
+.logo small{padding-left:14px;border-left:1px solid #3a3b40;font:600 .68rem/1.45 var(--body);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.logo small b{display:block;color:var(--text);font-weight:600}
+@media(max-width:700px){.logo img{height:42px}.logo small{display:none}}
+.back{color:var(--muted);text-decoration:none;font-size:.9rem}
+.back:hover{color:var(--text)}
+.checker{height:14px;background:repeating-conic-gradient(var(--text) 0 25%,var(--ink) 0 50%) 0 0/14px 14px}
+main{padding:80px 0 100px}
+.eyebrow{display:inline-block;font:600 .75rem/1 var(--body);letter-spacing:.24em;text-transform:uppercase;color:var(--red);margin-bottom:16px}
+h1{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:40px}
+.box{background:var(--paper2);border:1px solid var(--pline);border-top:3px solid var(--red);padding:30px}
+dl{display:grid;grid-template-columns:180px 1fr;gap:0}
+dt,dd{padding:12px 0;border-bottom:1px solid var(--pline)}
+dt{font:600 .72rem/1.9 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--muted-l)}
+dl > :nth-last-child(-n+2){border-bottom:0}
+@media(max-width:600px){dl{grid-template-columns:1fr}dt{border-bottom:0;padding-bottom:0}}
+footer{background:var(--ink);color:var(--muted);font-size:.9rem;padding:40px 0}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo" aria-label="AMB Kraftfahrzeugtechnik – zur Startseite">
+      <img src="img/amb-zeichen-hell.svg" alt="AMB" width="74" height="50">
+      <small><b>Kraftfahrzeugtechnik</b>Paderborn</small>
+    </a>
+    <a class="back" href="index.html">← Zur Startseite</a>
+  </div>
+</header>
+<div class="checker" aria-hidden="true"></div>
+
+<main>
+  <div class="wrap">
+    <span class="eyebrow">Rechtliches</span>
+    <h1 class="w">Impressum</h1>
+    <div class="box">
+      <dl>
+        <dt>Verantwortlich</dt>
+        <dd>AMB Kraftfahrzeugtechnik Paderborn<br>Akbulut<br>Pamplonastraße 48<br>33106 Paderborn</dd>
+        <dt>Geschäftsleitung</dt>
+        <dd>Mustafa Akbulut</dd>
+        <dt>Telefon</dt>
+        <dd><a href="tel:+49525131449">05251 / 31449</a></dd>
+        <dt>E-Mail</dt>
+        <dd><a href="mailto:info@amb-kfz.de">info@amb-kfz.de</a></dd>
+        <dt>USt-IdNr.</dt>
+        <dd>DE126231836</dd>
+      </dl>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="year">2026</span> AMB Kraftfahrzeugtechnik · Pamplonastraße 48 · 33106 Paderborn</div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
