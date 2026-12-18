@@ -289,9 +289,8 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
 .tform .label em{font-style:normal;color:var(--red2)}
 .tform .hint{display:block;font-size:.8rem;color:var(--warn);margin-top:8px;min-height:0}
 .tform .hint:empty{display:none}
-.tform .check{display:flex;gap:12px;align-items:flex-start;font-size:.85rem;color:var(--muted);cursor:pointer}
-.tform .check input{width:18px;height:18px;flex:none;margin-top:2px;padding:0;-webkit-appearance:auto;appearance:auto;accent-color:var(--red)}
-.tform .check a{text-decoration:underline}
+.tform .ds-note{font-size:.85rem;color:var(--muted)}
+.tform .ds-note a{text-decoration:underline;color:var(--text)}
 .tform .actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:24px}
 .tform .actions small{color:var(--muted);font-size:.82rem;max-width:36ch}
 .tform [aria-invalid=true]{border-color:var(--red2)}
@@ -503,7 +502,7 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
             </select>
           </div>
           <div class="full"><label class="label" for="fMsg">Nachricht</label><textarea id="fMsg" name="nachricht" placeholder="Was ist zu tun? Gibt es Auffälligkeiten?"></textarea></div>
-          <label class="check full"><input type="checkbox" id="fDs" required><span>Ich bin einverstanden, dass meine Angaben zur Bearbeitung der Anfrage verwendet werden. Mehr in der <a href="#">Datenschutzerklärung</a>. <em style="color:var(--red2);font-style:normal">*</em></span></label>
+          <p class="ds-note full">Ihre Angaben verwenden wir nur zur Bearbeitung Ihrer Anfrage. Details in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
         </div>
         <div class="actions">
           <button class="btn btn-red" type="submit"><span class="in"><svg class="i"><use href="#i-mail"/></svg>Terminanfrage senden</span></button>
@@ -548,7 +547,7 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
               <button class="btn btn-red" id="loadMap" type="button"><span class="in">Karte laden</span></button>
               <a class="btn btn-ghost js-route" href="#kontakt" target="_blank" rel="noopener"><span class="in">Route planen<svg class="i"><use href="#i-arrow"/></svg></span></a>
             </div>
-            <p>Beim Laden der Karte werden Daten an Google übertragen. Mehr dazu in der <a href="#" style="text-decoration:underline">Datenschutzerklärung</a>.</p>
+            <p>Beim Laden der Karte werden Daten an Google übertragen. Mehr dazu in der <a href="datenschutz.html" style="text-decoration:underline">Datenschutzerklärung</a>.</p>
           </div>
         </div>
       </div>
@@ -609,7 +608,7 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
       <img src="img/amb-logo-hell.svg" alt="AMB Kraftfahrzeugtechnik" width="91" height="70" style="display:block">
       <span>© <span id="year">2026</span> AMB Kraftfahrzeugtechnik · Pamplonastraße 48 · 33106 Paderborn</span>
     </div>
-    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="#">Datenschutz</a></nav>
+    <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
   </div>
 </footer>
 

@@ -43,6 +43,18 @@ dt{font:600 .72rem/1.9 var(--body);letter-spacing:.16em;text-transform:uppercase
 dl > :nth-last-child(-n+2){border-bottom:0}
 @media(max-width:600px){dl{grid-template-columns:1fr}dt{border-bottom:0;padding-bottom:0}}
 footer{background:var(--ink);color:var(--muted);font-size:.9rem;padding:40px 0}
+.box + .box{margin-top:22px}
+.box h2{font:italic 800 1.15rem/1.2 var(--wide);font-stretch:125%;text-transform:uppercase;margin-bottom:14px}
+.box h3{font-size:1rem;font-weight:600;margin:22px 0 6px}
+.box p,.box li{color:#3d3d39;font-size:.97rem}
+.box p + p{margin-top:10px}
+.box ul{margin:8px 0 0 20px}
+.box a{text-decoration:underline;text-underline-offset:2px}
+.box a:hover{color:var(--red)}
+.note{font-size:.85rem;color:var(--muted-l);margin-top:26px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav a{color:var(--muted);margin-left:18px;text-decoration:none}
+footer nav a:hover,footer nav a[aria-current]{color:var(--text)}
 </style>
 </head>
 <body>
@@ -61,25 +73,42 @@ footer{background:var(--ink);color:var(--muted);font-size:.9rem;padding:40px 0}
   <div class="wrap">
     <span class="eyebrow">Rechtliches</span>
     <h1 class="w">Impressum</h1>
+    <!-- ZU BESTÄTIGEN durch den Betrieb: Rechtsform (hier angenommen: Einzelunternehmen, Inhaber Mustafa Akbulut)
+         und Berufsbezeichnung. Bei einer GbR müssen alle Gesellschafter genannt werden. -->
     <div class="box">
+      <h2>Angaben gemäß § 5 DDG</h2>
       <dl>
-        <dt>Verantwortlich</dt>
-        <dd>AMB Kraftfahrzeugtechnik Paderborn<br>Akbulut<br>Pamplonastraße 48<br>33106 Paderborn</dd>
-        <dt>Geschäftsleitung</dt>
-        <dd>Mustafa Akbulut</dd>
+        <dt>Anbieter</dt>
+        <dd>AMB Kraftfahrzeugtechnik Paderborn<br>Inhaber: Mustafa Akbulut<br>Pamplonastraße 48<br>33106 Paderborn</dd>
         <dt>Telefon</dt>
-        <dd><a href="tel:+49525131449">05251 / 31449</a></dd>
+        <dd><a href="tel:+49525131449">05251 31449</a></dd>
         <dt>E-Mail</dt>
         <dd><a href="mailto:info@amb-kfz.de">info@amb-kfz.de</a></dd>
         <dt>USt-IdNr.</dt>
-        <dd>DE126231836</dd>
+        <dd>DE126231836 (gemäß § 27a Umsatzsteuergesetz)</dd>
       </dl>
     </div>
+
+    <div class="box">
+      <h2>Angaben zum Handwerksberuf</h2>
+      <dl>
+        <dt>Zuständige Kammer</dt>
+        <dd>Handwerkskammer Ostwestfalen-Lippe zu Bielefeld<br>Campus Handwerk 1, 33613 Bielefeld<br><a href="https://www.handwerk-owl.de" target="_blank" rel="noopener">www.handwerk-owl.de</a></dd>
+        <dt>Eintragung</dt>
+        <dd>Handwerksrolle der Handwerkskammer Ostwestfalen-Lippe zu Bielefeld</dd>
+        <dt>Berufsbezeichnung</dt>
+        <dd>Kraftfahrzeugtechniker-Handwerk, verliehen in der Bundesrepublik Deutschland</dd>
+        <dt>Berufsrecht</dt>
+        <dd>Gesetz zur Ordnung des Handwerks (Handwerksordnung), abrufbar unter <a href="https://www.gesetze-im-internet.de/hwo/" target="_blank" rel="noopener">gesetze-im-internet.de/hwo</a></dd>
+      </dl>
+    </div>
+
+    <p class="note">Hinweise zum Umgang mit Ihren Daten finden Sie in unserer <a href="datenschutz.html" style="text-decoration:underline">Datenschutzerklärung</a>.</p>
   </div>
 </main>
 
 <footer>
-  <div class="wrap">© <span id="year">2026</span> AMB Kraftfahrzeugtechnik · Pamplonastraße 48 · 33106 Paderborn</div>
+  <div class="wrap"><span>© <span id="year">2026</span> AMB Kraftfahrzeugtechnik · Pamplonastraße 48 · 33106 Paderborn</span><nav><a href="impressum.html" aria-current="page">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav></div>
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
