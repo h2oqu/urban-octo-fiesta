@@ -245,19 +245,15 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
 @media(max-width:900px){.contact-grid{grid-template-columns:1fr}.map{min-height:340px}}
 
 /* Bewertungen */
-.rev-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
-.score{display:flex;align-items:center;gap:18px}
-.score b{font-size:4.4rem}
 .stars{display:inline-flex;gap:2px;color:#fbbc04}
 .stars .i{width:18px;height:18px}
-.score small{display:block;color:var(--muted);font-size:.85rem;margin-top:4px}
-.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
-.rev{padding:28px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--red)}
-.rev .stars{margin-bottom:14px}
-.rev p{color:var(--muted);margin-bottom:16px;font-size:.96rem}
-.rev footer{font-size:.88rem}
-.rev-cta{margin-top:34px}
-@media(max-width:900px){.rev-grid{grid-template-columns:1fr}}
+.rating{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:34px;margin-top:44px;padding:34px 38px;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--red)}
+.rating .big{font:italic 800 5.4rem/1 var(--wide);font-stretch:125%}
+.rating .stars .i{width:24px;height:24px}
+.rating p{color:var(--muted);font-size:.95rem;margin-top:8px;max-width:46ch}
+.rating p b{color:var(--text);font-weight:600}
+.rating small{display:block;color:#7d7d78;font-size:.78rem;margin-top:10px}
+@media(max-width:900px){.rating{grid-template-columns:1fr;gap:18px;padding:28px}.rating .big{font-size:4.2rem}}
 
 /* Fahrzeughandel */
 .band{position:relative;overflow:hidden;background:var(--red);color:#fff;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
@@ -570,27 +566,19 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
 <!-- BEWERTUNGEN + HANDEL -->
 <section id="bewertungen" class="dark">
   <div class="wrap">
-    <div class="rev-head rv">
+    <div class="rv">
+      <span class="eyebrow">Kundenstimmen</span>
+      <h2 class="w">Das sagen<br>unsere <span class="red">Kunden.</span></h2>
+    </div>
+    <div class="rating rv">
+      <b class="big" aria-label="4,8 von 5 Sternen">4,8</b>
       <div>
-        <span class="eyebrow">Kundenstimmen</span>
-        <h2 class="w">Das sagen<br>unsere <span class="red">Kunden.</span></h2>
+        <span class="stars" aria-hidden="true"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span>
+        <p><b>93 Bewertungen</b> in unserem Google-Unternehmensprofil. Lesen Sie, was Kundinnen und Kunden über Reparatur, Service und Preise sagen – alle Bewertungen, ungefiltert direkt bei Google.</p>
+        <small>Stand: Dezember 2026</small>
       </div>
-      <div class="score">
-        <b class="w"><span class="ph">[x,x]</span></b>
-        <div>
-          <span class="stars"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span>
-          <small><span class="ph">[Anzahl]</span> Rezensionen bei Google</small>
-        </div>
-      </div>
-    </div>
-    <div class="rev-grid">
-      <figure class="rev rv"><span class="stars"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span><p><span class="ph">[Google-Bewertung 1]</span></p><footer><span class="ph">[Name / Kürzel]</span></footer></figure>
-      <figure class="rev rv"><span class="stars"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span><p><span class="ph">[Google-Bewertung 2]</span></p><footer><span class="ph">[Name / Kürzel]</span></footer></figure>
-      <figure class="rev rv"><span class="stars"><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg><svg class="i i-fill"><use href="#i-star"/></svg></span><p><span class="ph">[Google-Bewertung 3]</span></p><footer><span class="ph">[Name / Kürzel]</span></footer></figure>
-    </div>
-    <div class="rev-cta rv">
-      <!-- Link zum eigenen Google-Unternehmensprofil eintragen -->
-      <a class="btn btn-ghost" href="#bewertungen"><span class="in">Alle Bewertungen auf Google<svg class="i"><use href="#i-arrow"/></svg></span></a>
+      <!-- Link ggf. durch den „Teilen“-Link aus dem Google-Unternehmensprofil ersetzen -->
+      <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=AMB+Kraftfahrzeugtechnik+Pamplonastra%C3%9Fe+48+33106+Paderborn" target="_blank" rel="noopener"><span class="in">Alle Bewertungen auf Google<svg class="i"><use href="#i-arrow"/></svg></span></a>
     </div>
 
     <div class="band rv" id="handel" style="margin-top:100px">
@@ -619,7 +607,7 @@ td .tag{margin-left:8px;font-size:.58rem;padding:4px 7px}
       <li class="why-item rv"><svg class="i"><use href="#i-chat"/></svg><div><h3 class="w">Erst beraten, dann reparieren</h3><p>Wir erklären, was nötig ist, bevor wir loslegen. Keine bösen Überraschungen.</p></div></li>
       <li class="why-item rv"><svg class="i"><use href="#i-user"/></svg><div><h3 class="w">Persönlich statt anonym</h3><p>Ein fester Ansprechpartner, der Sie und Ihr Fahrzeug kennt.</p></div></li>
       <li class="why-item rv"><svg class="i"><use href="#i-flag"/></svg><div><h3 class="w">Alles an einem Ort</h3><p>HU, Reparatur und Nachprüfung in einer Werkstatt – ohne Fahrerei.</p></div></li>
-      <li class="why-item rv"><svg class="i i-fill"><use href="#i-star"/></svg><div><h3 class="w">Von Kunden bestätigt</h3><p><span class="ph">[x,x]</span> von 5 Sternen bei <span class="ph">[Anzahl]</span> Google-Rezensionen.</p></div></li>
+      <li class="why-item rv"><svg class="i i-fill"><use href="#i-star"/></svg><div><h3 class="w">Von Kunden bestätigt</h3><p>4,8 von 5 Sternen bei 93 Google-Bewertungen (Stand: Dezember 2026).</p></div></li>
     </ul>
   </div>
 </section>
