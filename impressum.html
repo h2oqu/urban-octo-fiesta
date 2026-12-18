@@ -2,6 +2,9 @@
 <html lang="de">
 <head>
 <meta charset="UTF-8">
+<!-- Sicherheitsrichtlinie: erlaubt nur eigene Dateien + Google-Maps-Einbettung.
+     Neue externe Dienste (Analytics, Widgets, Formular-Dienst) müssen hier ergänzt werden. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src https://maps.google.com https://www.google.com; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Impressum | AMB Kraftfahrzeugtechnik</title>
@@ -110,6 +113,6 @@ footer nav a:hover,footer nav a[aria-current]{color:var(--text)}
 <footer>
   <div class="wrap"><span>© <span id="year">2026</span> AMB Kraftfahrzeugtechnik · Pamplonastraße 48 · 33106 Paderborn</span><nav><a href="impressum.html" aria-current="page">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav></div>
 </footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="js/jahr.js"></script>
 </body>
 </html>
